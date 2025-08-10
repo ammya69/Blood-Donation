@@ -1,0 +1,49 @@
+{
+  "project_info": {
+    "project_number": "78576359100",
+    "firebase_url": "https://blood-donation-fd1e2-default-rtdb.firebaseio.com",
+    "project_id": "blood-donation-fd1e2",
+    "storage_bucket": "blood-donation-fd1e2.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:78576359100:android:58b82318e21f04287662b9",
+        "android_client_info": {
+          "package_name": "com.example.blooddonation"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAWDxzsE1Kdm8e7W6tMe75ofLe3PfXp4wQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:78576359100:android:1e1546a83d6404967662b9",
+        "android_client_info": {
+          "package_name": "com.example.blooddonation.debug"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAWDxzsE1Kdm8e7W6tMe75ofLe3PfXp4wQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Primary Colors -->
+    <color name="primary">#D32F2F</color>
+    <color name="primary_dark">#B71C1C</color>
+    <color name="primary_light">#FFCDD2</color>
+    <color name="primary_variant">#C62828</color>
+    
+    <!-- Secondary Colors -->
+    <color name="secondary">#1976D2</color>
+    <color name="secondary_dark">#1565C0</color>
+    <color name="secondary_light">#BBDEFB</color>
+    <color name="secondary_variant">#0D47A1</color>
+    
+    <!-- Accent Colors -->
+    <color name="accent">#FF5722</color>
+    <color name="accent_dark">#E64A19</color>
+    <color name="accent_light">#FFCCBC</color>
+    
+    <!-- Background Colors -->
+    <color name="background">#FFFFFF</color>
+    <color name="surface">#FFFFFF</color>
+    <color name="surface_variant">#F5F5F5</color>
+    <color name="background_secondary">#F8F9FA</color>
+    
+    <!-- Text Colors -->
+    <color name="text_primary">#212121</color>
+    <color name="text_secondary">#757575</color>
+    <color name="text_hint">#BDBDBD</color>
+    <color name="text_disabled">#9E9E9E</color>
+    <color name="text_on_primary">#FFFFFF</color>
+    <color name="text_on_secondary">#FFFFFF</color>
+    
+    <!-- Status Colors -->
+    <color name="success">#4CAF50</color>
+    <color name="success_light">#C8E6C9</color>
+    <color name="warning">#FF9800</color>
+    <color name="warning_light">#FFE0B2</color>
+    <color name="error">#F44336</color>
+    <color name="error_light">#FFCDD2</color>
+    <color name="info">#2196F3</color>
+    <color name="info_light">#BBDEFB</color>
+    
+    <!-- Blood Group Colors -->
+    <color name="blood_a_positive">#E91E63</color>
+    <color name="blood_a_negative">#9C27B0</color>
+    <color name="blood_b_positive">#3F51B5</color>
+    <color name="blood_b_negative">#673AB7</color>
+    <color name="blood_ab_positive">#009688</color>
+    <color name="blood_ab_negative">#795548</color>
+    <color name="blood_o_positive">#FF5722</color>
+    <color name="blood_o_negative">#607D8B</color>
+    
+    <!-- Notification Colors -->
+    <color name="notification_color">#D32F2F</color>
+    <color name="notification_background">#FFEBEE</color>
+    
+    <!-- Emergency Colors -->
+    <color name="emergency">#D32F2F</color>
+    <color name="emergency_light">#FFCDD2</color>
+    <color name="urgent">#FF5722</color>
+    <color name="urgent_light">#FFCCBC</color>
+    
+    <!-- Divider and Border Colors -->
+    <color name="divider">#E0E0E0</color>
+    <color name="border">#BDBDBD</color>
+    <color name="border_light">#EEEEEE</color>
+    
+    <!-- Shadow Colors -->
+    <color name="shadow">#000000</color>
+    <color name="shadow_light">#1F000000</color>
+    
+    <!-- Transparent Colors -->
+    <color name="transparent">#00000000</color>
+    <color name="semi_transparent">#80000000</color>
+    <color name="overlay">#66000000</color>
+    
+    <!-- Legacy Colors (for backward compatibility) -->
+    <color name="black">#000000</color>
+    <color name="white">#FFFFFF</color>
+    <color name="gray">#757575</color>
+    <color name="light_gray">#F5F5F5</color>
+    <color name="dark_gray">#424242</color>
+</resources>
